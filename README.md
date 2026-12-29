@@ -8,4 +8,4 @@ NAS, serwery i dyski w chmurze prosto w Finderze. macOS 15.6 lub nowszy.
 
 Kolejne wersje instalują się same.
 
-Aplikacja powstała na podstawie projektu open source [Hamasen](https://github.com/KoukeNeko/Hamasen) (© 2026 KoukeNeko, Apache License 2.0) i została zmieniona. Treść licencji jest w aplikacji.
+Aplikacji można używać bezpłatnie, bez gwarancji. © 2026 Łukasz Kociszewski. Licencje składników open source są w aplikacji: O aplikacji › Pokaż licencje.
