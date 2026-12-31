@@ -3,13 +3,13 @@
   <channel>
     <title>Mount-O-Matic</title>
     <item>
-      <title>1.0 (11)</title>
-      <pubDate>Tue, 29 Dec 2026 17:25:14 +0100</pubDate>
-      <sparkle:version>11</sparkle:version>
+      <title>1.0 (12)</title>
+      <pubDate>Thu, 31 Dec 2026 08:33:14 +0100</pubDate>
+      <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Aktualizacje startują od razu po uruchomieniu aplikacji.</description>
-      <enclosure url="https://github.com/applewpracy/mountomatic/releases/download/v1.0-11/Mount-O-Matic_1.0_11.dmg" type="application/octet-stream" sparkle:edSignature="zl5+0ZXPKUesBfZ8TOHrzi6r92QFwfSMwMed16weQfwd96XcSFMSkQuONgcP5DKYxo7lHTFBfxj/40/KpNGOCg==" length="28867106" />
+      <description sparkle:format="plain-text">Zerwane połączenie z serwerem plików nie zamyka już programu.</description>
+      <enclosure url="https://github.com/applewpracy/mountomatic/releases/download/v1.0-12/Mount-O-Matic_1.0_12.dmg" type="application/octet-stream" sparkle:edSignature="21hrUuVnLbzQ+Qt4dhXFn610FpVSv6cWgg7PHWfPAg6j7PwkiP2iH6WH+fAdyDyKSsHMAE32LwYucM19aMx0DQ==" length="28867879" />
     </item>
   </channel>
 </rss>
